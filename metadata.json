@@ -1,0 +1,8 @@
+{
+  "name": "Pos",
+  "description": "Professional Point of Sale system with scale integration, barcode scanning, and inventory management.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

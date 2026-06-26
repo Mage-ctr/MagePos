@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9333ea;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background Shape -->
+  <rect x="64" y="64" width="384" height="384" rx="80" ry="80" fill="url(#grad1)" filter="url(#shadow)" />
+  
+  <!-- Store Icon Simplified -->
+  <path d="M352 192H160c-17.7 0-32-14.3-32-32s14.3-32 32-32h192c17.7 0 32 14.3 32 32s-14.3 32-32 32z" fill="#ffffff" opacity="0.9"/>
+  <path d="M160 224h192v160c0 17.7-14.3 32-32 32H192c-17.7 0-32-14.3-32-32V224z" fill="#ffffff"/>
+  <path d="M256 128L128 384h256L256 128z" fill="#ffffff" opacity="0.2"/>
+  
+  <!-- Letter N for Nexus -->
+  <path d="M220 280h-20v80h20l30-45v45h20v-80h-20l-30 45v-45z" fill="#3b82f6"/>
+</svg>

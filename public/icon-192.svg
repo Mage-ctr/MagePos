@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#3b82f6" rx="40" ry="40"/>
+  <path d="M62 62h68l-12 68H74z" fill="none" stroke="#ffffff" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="78" cy="146" r="10" fill="#ffffff"/>
+  <circle cx="114" cy="146" r="10" fill="#ffffff"/>
+  <path d="M62 62H46" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <text x="96" y="110" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">POS</text>
+</svg>
